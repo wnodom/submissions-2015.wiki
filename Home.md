@@ -2,7 +2,11 @@
 
 Wants pawn term, dare worsted ladle gull hoe lift wetter murder inner ladle cordage, honor itch offer lodge dock florist. Disk ladle gull orphan worry ladle cluck wetter putty ladle rat hut, an fur disk raisin pimple colder Ladle Rat Rotten Hut.
 
-Wan moaning, Rat Rotten Hut's murder colder inset, "Ladle Rat Rotten Hut, heresy ladle basking winsome burden barter an shirker cockles. Tick disk ladle basking tutor cordage offer groin-murder hoe lifts honor udder site offer florist. Shaker lake! Dun stopper laundry wrote! An yonder nor sorghum-stenches, dun stopper torque wet strainers!"
+Wan moaning, Rat Rotten Hut's murder colder inset, "Ladle Rat Rotten
+Hut, heresy ladle basking winsome burden barter an shirker cockles. Tick
+disk ladle basking tutor cordage offer groin-murder hoe lifts honor
+udder site offer florist. Shaker lake! Dun stopper laundry wrote! An
+yonder nor sorghum-stenches, dun stopper torque wet strainers!"
 
 "Hoe-cake, murder," resplendent Ladle Rat Rotten Hut, an tickle ladle basking an stuttered oft. Honor wrote tutor cordage offer groin-murder, Ladle Rat Rotten Hut mitten anomalous woof. "Wail, wail, wail!" set disk wicket woof, "Evanescent Ladle Rat Rotten Hut! Wares are putty ladle gull goring wizard ladle basking?"
 
